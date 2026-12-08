@@ -1,0 +1,29 @@
+# environments & caches
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# never commit credentials
+client_secret.json
+token.json
+
+# per-folder sync state (lives in synced folders, not this repo)
+.drivesync/
+
+# local working notes
+PLAN.md
+DEBUG-NOTES.md
+.claude
+PROJECT-NOTES.md
+data-points.md
+CLAUDE.md
+
+# internal planning docs (never committed)
+docs/internal/
