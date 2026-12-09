@@ -5,7 +5,7 @@ name: Release
 # repo, and mints a short-lived credential for the run.
 #
 # Before the first release, add a publisher on PyPI for:
-#   owner udbhav07 / repo drivesync / workflow release.yml / environment pypi
+#   owner lokeshgubbala3659 / repo drivesync / workflow release.yml / environment pypi
 
 on:
   push:
